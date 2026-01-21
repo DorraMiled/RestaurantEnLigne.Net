@@ -1,0 +1,50 @@
+﻿@model Tp4Auth.Models.Ingredient
+
+@{
+    ViewData["Title"] = "Delete Ingredient";
+}
+
+<h1 class="text-center text-danger my-4"><i class="bi bi-trash"></i> Supprimer l'Ingrédient</h1>
+
+<div class="container d-flex justify-content-center">
+    <div class="card shadow-sm" style="max-width: 600px; width: 100%;">
+        <div class="card-body">
+            <h4 class="card-title text-center mb-4">Êtes-vous sûr de vouloir supprimer cet ingrédient ?</h4>
+
+            <dl class="row">
+                <dt class="col-sm-4">
+                    <i class="bi bi-leaf"></i> <strong>@Html.DisplayNameFor(model => model.Name)</strong>
+                </dt>
+                <dd class="col-sm-8">
+                    @Html.DisplayFor(model => model.Name)
+                </dd>
+
+                <dt class="col-sm-4">
+                    <i class="bi bi-heart"></i> <strong>@Html.DisplayNameFor(model => model.calories)</strong>
+                </dt>
+                <dd class="col-sm-8">
+                    @Html.DisplayFor(model => model.calories) kcal
+                </dd>
+            </dl>
+
+            <div class="d-flex justify-content-center mt-4">
+                <form asp-action="Delete" class="d-inline">
+                    <input type="hidden" asp-for="IngredientId" />
+                    <button type="submit" class="btn btn-danger mx-2">
+                        <i class="bi bi-trash"></i> Supprimer
+                    </button>
+                </form>
+
+                <a asp-action="Index" class="btn btn-secondary mx-2">
+                    <i class="bi bi-arrow-left-circle"></i> Retour à la liste
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.AspNetUserRoles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\productingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\productingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\orders\\manageorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\orders\\manageorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\ordermanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\ordermanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\orders\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\orders\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\orders\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\orders\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.OrderItems.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\orders\\editstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\orders\\editstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\models\\orderitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\models\\orderitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|c:\\users\\dell\\source\\repos\\tp4auth\\tp4auth\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0E16D63-3281-49FC-A8AB-480219458366}|Tp4Auth\\Tp4Auth.csproj|solutionrelative:tp4auth\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 244,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T11:13:26.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.AspNetUserRoles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.AspNetUserRoles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.AspNetUserRoles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-20T22:12:38.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Tp4Auth\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAADwvw4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T21:58:19.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Tp4Auth\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T21:56:05.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T21:45:38.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T12:44:56.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Tp4Auth\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAkwA0BAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T11:42:39.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\ProductIngredient.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\ProductIngredient.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\ProductIngredient.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\ProductIngredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T14:35:24.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderManagementViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderManagementViewModel.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\OrderManagementViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderManagementViewModel.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\OrderManagementViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T12:27:32.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Category.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T14:25:53.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T23:01:06.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Product.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T14:35:30.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T21:45:28.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\ManageOrders.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Orders\\ManageOrders.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\ManageOrders.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Orders\\ManageOrders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T23:21:28.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwCUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T23:09:25.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\Order.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T11:51:57.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\OrderViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderViewModel.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T12:31:16.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ProductCard.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Shared\\_ProductCard.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Shared\\_ProductCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T22:57:52.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Orders\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\Cart.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Orders\\Cart.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T23:02:50.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ViewOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\ViewOrders.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Orders\\ViewOrders.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\ViewOrders.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Orders\\ViewOrders.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwEUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T23:04:52.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T11:41:43.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditStatus.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\EditStatus.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Orders\\EditStatus.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Orders\\EditStatus.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Orders\\EditStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T11:58:57.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "dbo.OrderItems.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.OrderItems.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.OrderItems.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-20T12:04:13.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/aspnet_Tp4Auth_f20c1133_29a3_4f8e_ba39_858ac8fa3fca/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-20T12:09:05.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderItemViewModel.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Models\\OrderItemViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Models\\OrderItemViewModel.cs",
+              "RelativeToolTip": "Tp4Auth\\Models\\OrderItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T11:40:08.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "Tp4Auth\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T23:16:54.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAEMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T22:56:17.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Tp4Auth\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Tp4Auth\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T23:16:46.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Tp4Auth\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Tp4Auth\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAUwLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-19T22:55:36.615Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

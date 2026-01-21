@@ -1,0 +1,58 @@
+﻿@model Tp4Auth.Models.Ingredient
+
+@{
+    ViewData["Title"] = "Modifier l'Ingrédient";
+}
+
+<div class="container mt-5">
+
+   
+
+    <h1 class="text-center text-primary my-4">
+        <i class="bi bi-pencil-fill me-2"></i>Modifier l'Ingrédient
+</h1>
+
+    <!-- Formulaire de modification -->
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <form asp-action="Edit">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                <input type="hidden" asp-for="IngredientId" />
+
+                <!-- Champ pour le nom de l'ingrédient -->
+                <div class="form-group mb-3">
+                    <label asp-for="Name" class="control-label"><i class="bi bi-leaf me-1"></i> Nom de l'ingrédient</label>
+                    <input asp-for="Name" class="form-control" placeholder="Entrez le nom de l'ingrédient" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <!-- Champ pour les calories -->
+                <div class="form-group mb-3">
+                    <label asp-for="calories" class="control-label"><i class="bi bi-heart me-1"></i> Calories</label>
+                    <input asp-for="calories" class="form-control" placeholder="Entrez les calories" />
+                    <span asp-validation-for="calories" class="text-danger"></span>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <div class="form-group">
+                    <input type="submit" value="Sauvegarder" class="btn btn-primary w-100" />
+                </div>
+            </form>
+            
+            <div class="text-center mt-4">
+                <a asp-action="Index" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left-circle"></i> Retour à la liste
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+

@@ -1,0 +1,58 @@
+﻿@model IEnumerable<Tp4Auth.Models.Ingredient>
+
+@{
+    ViewData["Title"] = "Liste des Ingrédients";
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-danger m-0">
+            <i class="bi bi-list-ul me-2"></i>Tableau des Ingrédients
+        </h2>
+        <a class="btn btn-success" asp-action="Create">
+            <i class="bi bi-plus-circle me-1"></i>Ajouter un Ingrédient
+        </a>
+      
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            <i class="bi bi-exclamation-circle me-2"></i>Aucun ingrédient disponible pour le moment.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive shadow-sm rounded">
+            <table class="table table-hover table-striped align-middle">
+                <thead style="background-color: #fff0f0;">
+                    <tr>
+                        <th class="text-danger">@Html.DisplayNameFor(model => model.First().Name)</th>
+                        <th class="text-danger">@Html.DisplayNameFor(model => model.First().calories)</th>
+                        <th class="text-danger text-center">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                            <td>@Html.DisplayFor(modelItem => item.calories) kcal</td>
+                            <td class="text-center">
+                                <a class="btn btn-sm btn-outline-primary me-1" asp-action="Edit" asp-route-id="@item.IngredientId" title="Modifier">
+                                    <i class="bi bi-pencil"></i>
+                                </a>
+                                <a class="btn btn-sm btn-outline-info me-1" asp-action="Details" asp-route-id="@item.IngredientId" title="Détails">
+                                    <i class="bi bi-info-circle"></i>
+                                </a>
+                                <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@item.IngredientId" title="Supprimer">
+                                    <i class="bi bi-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

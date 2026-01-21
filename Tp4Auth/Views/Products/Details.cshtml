@@ -1,0 +1,87 @@
+﻿@model Tp4Auth.Models.Product
+
+@{
+    ViewData["Title"] = "Détails du produit";
+}
+
+<h1 class="text-center text-primary my-4">
+    <i class="bi bi-box-seam"></i> Détails du produit
+</h1>
+
+<div class="container d-flex justify-content-center">
+    <div class="card shadow-lg rounded-4" style="max-width: 800px; width: 100%;">
+        <div class="row g-0">
+            <!-- Section Image -->
+            <div class="col-md-5 text-center p-3">
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <img src="@Model.ImageUrl" class="img-fluid rounded-3" alt="Image du produit" style="max-height: 250px; object-fit: cover;" />
+                }
+                else
+                {
+                    <div class="text-muted fst-italic mt-5">Pas d’image disponible</div>
+                }
+            </div>
+
+            <!-- Section Détails produit -->
+            <div class="col-md-7">
+                <div class="card-body">
+                    <h4 class="card-title text-secondary mb-3">
+                        <i class="bi bi-tag me-2"></i> @Model.Name
+                    </h4>
+
+                    <!-- Description -->
+                    <p class="card-text mb-2">
+                        <i class="bi bi-card-text me-2"></i> <strong>Description :</strong> @Model.Description
+                    </p>
+
+                    <!-- Prix -->
+                    <p class="card-text mb-2">
+                        <i class="bi bi-currency-euro me-2"></i> <strong>Prix :</strong> @Model.Price D
+                    </p>
+
+                    <!-- Catégorie -->
+                    <p class="card-text mb-2">
+                        <i class="bi bi-tags me-2"></i> <strong>Catégorie :</strong> @Model.Category?.Name
+                    </p>
+
+                    <!-- Ingrédients -->
+                    <p class="card-text mb-2">
+                        <i class="bi bi-list-ul me-2"></i> <strong>Ingrédients :</strong>
+                        @if (Model.ProductIngredients != null && Model.ProductIngredients.Any())
+                        {
+                            <ul class="list-group list-group-flush">
+                                @foreach (var ingredient in Model.ProductIngredients)
+                                {
+                                    <li class="list-group-item">
+                                        @ingredient.Ingredient.Name -
+                                        <span class="text-muted fw-light">@ingredient.Ingredient.calories kcal</span>
+                                    </li>
+                                }
+                            </ul>
+                        }
+                        else
+                        {
+                        <p class="text-muted fst-italic mt-3">Aucun ingrédient disponible.</p>
+                        }
+                    </p>
+
+                    <!-- Calories -->
+                    <p class="card-text mb-3">
+                        <i class="bi bi-fire me-2"></i> <strong>Calories :</strong> @Model.TotCalories kcal
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Actions -->
+<div class="text-center mt-4">
+    <a asp-action="Edit" asp-route-id="@Model?.ProductId" class="btn btn-warning me-2">
+        <i class="bi bi-pencil-square me-2"></i> Modifier
+    </a>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left-circle me-2"></i> Retour à la liste
+    </a>
+</div>

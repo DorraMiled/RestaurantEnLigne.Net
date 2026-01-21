@@ -1,0 +1,97 @@
+﻿@model IEnumerable<Tp4Auth.Models.Order>
+
+@{
+    ViewData["Title"] = "Mes Commandes";
+}
+
+<div class="container py-4">
+    <h2 class="text-success mb-4 text-center">
+        <i class="bi bi-receipt-cutoff"></i> Historique de vos commandes
+    </h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            <i class="bi bi-info-circle"></i> Vous n’avez encore passé aucune commande.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle shadow-sm">
+                <thead class="table-success text-dark">
+                    <tr class="text-center">
+                        <th><i class="bi bi-calendar3"></i> Date</th>
+                        <th><i class="bi bi-cash-coin"></i> Montant</th>
+                        <th><i class="bi bi-box-seam"></i> Détails</th>
+                        <th><i class="bi bi-flag"></i> État</th>
+                        <th><i class="bi bi-star-half"></i> Avis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var order in Model)
+                    {
+                        <tr>
+                            <td class="text-center">@order.OrderDate.ToString("dd/MM/yyyy")</td>
+                            <td class="text-center fw-semibold">@order.TotalAmout.ToString("C")</td>
+                            <td>
+                                <ul class="list-unstyled mb-0">
+                                    @foreach (var item in order.OrderItems)
+                                    {
+                                        <li>
+                                            <i class="bi bi-dot"></i>
+                                            <span class="fw-semibold">@item.Product.Name</span>
+                                            — @item.Quantity x @item.Price D
+                                        </li>
+                                    }
+                                </ul>
+                            </td>
+                            <td class="text-center">
+                                @Html.Raw(order.Status switch
+                                    {
+                                        Tp4Auth.Models.OrderStatus.EnAttente => "<span class='badge bg-warning text-dark'>En Attente</span>",
+                                        Tp4Auth.Models.OrderStatus.EnCours => "<span class='badge bg-info text-dark'>En Cours</span>",
+                                        Tp4Auth.Models.OrderStatus.Livree => "<span class='badge bg-success'>Livrée</span>",
+                                        Tp4Auth.Models.OrderStatus.Annulee => "<span class='badge bg-danger'>Annulée</span>",
+                                        _ => "<span class='badge bg-secondary'>Indéfini</span>"
+                                    })
+                            </td>
+                            <td>
+                                @if (order.Avis == null)
+                                {
+                                    <form asp-action="SubmitRating" method="post">
+                                        <input type="hidden" name="orderId" value="@order.OrderId" />
+                                        <div class="rating-stars">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <input type="radio" id="star-@order.OrderId-@i" name="rating" value="@i" />
+                                                <label for="star-@order.OrderId-@i" title="@i étoiles">★</label>
+                                            }
+                                        </div>
+                                        <button type="submit" class="btn btn-sm btn-primary mt-1">Noter</button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <span class="text-warning">
+                                        @for (int i = 1; i <= 5; i++)
+                                        {
+                                            if (i <= order.Avis)
+                                            {
+                                                <text>★</text>
+                                            }
+                                            else
+                                            {
+                                                <text>☆</text>
+                                            }
+                                        }
+                                    </span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

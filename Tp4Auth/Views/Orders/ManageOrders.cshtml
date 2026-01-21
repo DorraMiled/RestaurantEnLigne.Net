@@ -1,0 +1,224 @@
+﻿@model IEnumerable<Tp4Auth.Models.Order>
+
+@{
+    ViewData["Title"] = "Liste des Commandes";
+}
+
+<div class="container-fluid">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="h2 text-primary">
+                <i class="bi bi-speedometer2 me-2"></i>Liste des commandes
+            </h1>
+           
+        </div>
+        <div class="bg-light p-3 rounded-3">
+            <small class="text-muted">Total commandes</small>
+            <h3 class="mb-0">@Model.Count()</h3>
+        </div>
+    </div>
+
+   
+    <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h5 class="card-title mb-md-0">
+                        <i class="bi bi-cart4 text-primary me-2"></i>Gestion des commandes
+                    </h5>
+                </div>
+                <div class="col-md-6">
+                    <form method="get" class="row g-2">
+                        <div class="col-md-8">
+                            <select name="statusFilter" class="form-select" onchange="this.form.submit()">
+                                <option value="">Tous les états</option>
+                                <option value="EnAttente" selected="@(Context.Request.Query["statusFilter"] == "EnAttente")">En Attente</option>
+                                <option value="EnCours" selected="@(Context.Request.Query["statusFilter"] == "EnCours")">En Cours</option>
+                                <option value="Livree" selected="@(Context.Request.Query["statusFilter"] == "Livree")">Livrée</option>
+                                <option value="Annulee" selected="@(Context.Request.Query["statusFilter"] == "Annulee")">Annulée</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="bi bi-funnel me-1"></i>Filtrer
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info fade show" role="alert">
+            <i class="bi bi-info-circle me-2"></i>
+            <strong>Aucune commande @(Context.Request.Query["statusFilter"].Count > 0 ? "avec cet état" : "enregistrée").</strong>
+        </div>
+    }
+    else
+    {
+        <form method="post" asp-action="UpdateOrderStatus">
+            <div class="row">
+                <!-- Colonne des commandes -->
+                <div class="col-lg-8">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        @foreach (var order in Model)
+                        {
+                            <div class="col">
+                                <div class="card h-100 border-0 shadow-sm hover-effect">
+                                    <div class="card-header bg-white border-bottom-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h5 class="mb-0 text-primary">Commande #@order.OrderId</h5>
+                                            <span class="badge bg-@GetStatusBadgeColor(order.Status)">
+                                                @order.Status
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="mb-3">
+                                            <div class="d-flex align-items-center mb-2">
+                                                <i class="bi bi-person-circle me-2 text-muted"></i>
+                                                <span>@order.User?.UserName</span>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-2">
+                                                <i class="bi bi-calendar me-2 text-muted"></i>
+                                                <span>@order.OrderDate.ToString("dd/MM/yyyy HH:mm")</span>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <i class="bi bi-cash-coin me-2 text-muted"></i>
+                                                <span>@order.TotalAmout D</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="border-top pt-3">
+                                            <h6 class="small text-uppercase text-muted mb-3">Détails de la commande</h6>
+                                            <ul class="list-unstyled">
+                                                @foreach (var item in order.OrderItems)
+                                                {
+                                                    <li class="mb-2 d-flex justify-content-between">
+                                                        <div>
+                                                            <span class="text-primary">@item.Quantity x</span> @item.Product.Name
+                                                        </div>
+                                                        <span>@((item.Quantity * item.Price)) D</span>
+                                                    </li>
+                                                }
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card-footer bg-white border-top-0 pt-0">
+                                        <div class="mb-3">
+                                            <label class="form-label small">Modifier l'état :</label>
+                                            <select class="form-select form-select-sm" name="Statuses">
+                                                <option value="EnAttente" selected="@(order.Status == Tp4Auth.Models.OrderStatus.EnAttente)">En Attente</option>
+                                                <option value="EnCours" selected="@(order.Status == Tp4Auth.Models.OrderStatus.EnCours)">En Cours</option>
+                                                <option value="Livree" selected="@(order.Status == Tp4Auth.Models.OrderStatus.Livree)">Livrée</option>
+                                                <option value="Annulee" selected="@(order.Status == Tp4Auth.Models.OrderStatus.Annulee)">Annulée</option>
+                                            </select>
+                                            <input type="hidden" name="OrderIds" value="@order.OrderId" />
+                                        </div>
+
+                                        @if (order.Avis != null)
+                                        {
+                                            <div class="d-flex align-items-center">
+                                                <span class="me-2 small">Satisfaction :</span>
+                                                <div class="text-warning">
+                                                    @for (int i = 1; i <= 5; i++)
+                                                    {
+                                                        <i class="@(i <= order.Avis ? "bi bi-star-fill" : "bi bi-star")"></i>
+                                                    }
+                                                </div>
+                                            </div>
+                                        }
+                                        else
+                                        {
+                                            <div class="text-muted small">
+                                                <i class="bi bi-info-circle me-1"></i>Aucun avis laissé
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Panneau de résumé -->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm sticky-top" style="top: 20px;">
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">
+                                <i class="bi bi-sliders text-primary me-2"></i>
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="bi bi-check-circle me-2"></i>Mettre à jour les statuts
+                                </button>
+                               
+                            </div>
+
+                            <div class="mt-4">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                        En attente
+                                        <span class="badge bg-primary rounded-pill">@Model.Count(o => o.Status == Tp4Auth.Models.OrderStatus.EnAttente)</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                        En cours
+                                        <span class="badge bg-info rounded-pill">@Model.Count(o => o.Status == Tp4Auth.Models.OrderStatus.EnCours)</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                        Livrées
+                                        <span class="badge bg-success rounded-pill">@Model.Count(o => o.Status == Tp4Auth.Models.OrderStatus.Livree)</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                        Annulées
+                                        <span class="badge bg-danger rounded-pill">@Model.Count(o => o.Status == Tp4Auth.Models.OrderStatus.Annulee)</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    }
+</div>
+
+@functions {
+    string GetStatusBadgeColor(Tp4Auth.Models.OrderStatus status)
+    {
+        switch (status)
+        {
+            case Tp4Auth.Models.OrderStatus.EnAttente:
+                return "warning";
+            case Tp4Auth.Models.OrderStatus.EnCours:
+                return "info";
+            case Tp4Auth.Models.OrderStatus.Livree:
+                return "success";
+            case Tp4Auth.Models.OrderStatus.Annulee:
+                return "danger";
+            default:
+                return "secondary";
+        }
+    }
+}
+
+<style>
+    .hover-effect {
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+        .hover-effect:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+        }
+
+    .sticky-top {
+        position: -webkit-sticky;
+        position: sticky;
+    }
+</style>

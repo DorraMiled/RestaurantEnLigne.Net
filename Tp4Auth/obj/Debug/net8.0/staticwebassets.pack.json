@@ -1,0 +1,809 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Tp4Auth.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Tp4Auth.koso1jixig.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\css\\main.css",
+      "PackagePath": "staticwebassets\\css\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\03ae50af-2db5-44dd-9f60-7da822796037.jpg",
+      "PackagePath": "staticwebassets\\images\\03ae50af-2db5-44dd-9f60-7da822796037.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\0992908c-0c18-449c-9d21-9f36b443b042.webp",
+      "PackagePath": "staticwebassets\\images\\0992908c-0c18-449c-9d21-9f36b443b042.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\192e7b9f-a1c4-450e-9897-aa706ce39bd3.jpg",
+      "PackagePath": "staticwebassets\\images\\192e7b9f-a1c4-450e-9897-aa706ce39bd3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\31e50f56-dddc-426d-a640-d3f0ce88a76d.jpg",
+      "PackagePath": "staticwebassets\\images\\31e50f56-dddc-426d-a640-d3f0ce88a76d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\39e1abdf-1043-4548-b7c5-37540a91fa85.webp",
+      "PackagePath": "staticwebassets\\images\\39e1abdf-1043-4548-b7c5-37540a91fa85.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\3dfcacb2-8735-403f-83c5-4298a3cbd905.jpg",
+      "PackagePath": "staticwebassets\\images\\3dfcacb2-8735-403f-83c5-4298a3cbd905.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\3e040cce-9ac9-417e-959e-577399051118_beef taco.jpg",
+      "PackagePath": "staticwebassets\\images\\3e040cce-9ac9-417e-959e-577399051118_beef taco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\4644a99c-c698-4bf7-ad08-b7fdbdb59442.jpg",
+      "PackagePath": "staticwebassets\\images\\4644a99c-c698-4bf7-ad08-b7fdbdb59442.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\5afe9a93-ef05-4166-a44d-6521e79ed521.jpg",
+      "PackagePath": "staticwebassets\\images\\5afe9a93-ef05-4166-a44d-6521e79ed521.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\5cad5070-0729-4fef-bd54-c5d948afd8c4_beef taco.jpg",
+      "PackagePath": "staticwebassets\\images\\5cad5070-0729-4fef-bd54-c5d948afd8c4_beef taco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\632e6e59-0fe4-40fe-957e-ad753a6a1d2c.jpg",
+      "PackagePath": "staticwebassets\\images\\632e6e59-0fe4-40fe-957e-ad753a6a1d2c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\6a8a5ade-5a92-4ddd-a72d-a1efe11e1244.jpg",
+      "PackagePath": "staticwebassets\\images\\6a8a5ade-5a92-4ddd-a72d-a1efe11e1244.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\7b352a6f-f2f2-4cfe-8aa1-f68719261d34.webp",
+      "PackagePath": "staticwebassets\\images\\7b352a6f-f2f2-4cfe-8aa1-f68719261d34.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\7b6ad76b-a766-4464-bd28-432717cf517f.jpg",
+      "PackagePath": "staticwebassets\\images\\7b6ad76b-a766-4464-bd28-432717cf517f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\804acb28-d808-4a43-ace4-b1ef6075ca03.jpg",
+      "PackagePath": "staticwebassets\\images\\804acb28-d808-4a43-ace4-b1ef6075ca03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\87ded352-27e1-459d-ab06-f44a371064a1_fish taco.jpg",
+      "PackagePath": "staticwebassets\\images\\87ded352-27e1-459d-ab06-f44a371064a1_fish taco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\8cbb6e92-a8df-4cc9-a67d-53a2966a2658.webp",
+      "PackagePath": "staticwebassets\\images\\8cbb6e92-a8df-4cc9-a67d-53a2966a2658.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\953875e6-1941-4205-b90f-80f39c32760b.jpg",
+      "PackagePath": "staticwebassets\\images\\953875e6-1941-4205-b90f-80f39c32760b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\9f45f951-c14a-4f56-aec7-2eb86ba612b4.jpg",
+      "PackagePath": "staticwebassets\\images\\9f45f951-c14a-4f56-aec7-2eb86ba612b4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\a2575fb6-f3d4-495c-b890-17d2e9d5c786.jpg",
+      "PackagePath": "staticwebassets\\images\\a2575fb6-f3d4-495c-b890-17d2e9d5c786.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\a2a8a3e3-25e0-4620-9018-82c082b88b05.webp",
+      "PackagePath": "staticwebassets\\images\\a2a8a3e3-25e0-4620-9018-82c082b88b05.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\be31b34f-4b52-493a-a488-21351ed1a5a0.webp",
+      "PackagePath": "staticwebassets\\images\\be31b34f-4b52-493a-a488-21351ed1a5a0.webp"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\beef taco.jpg",
+      "PackagePath": "staticwebassets\\images\\beef taco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\ca7b60bd-c01d-4176-9282-5cf0c9e96603.jpg",
+      "PackagePath": "staticwebassets\\images\\ca7b60bd-c01d-4176-9282-5cf0c9e96603.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\cb3df4da-2ba8-4607-b52e-c7ab466e7f30.jpg",
+      "PackagePath": "staticwebassets\\images\\cb3df4da-2ba8-4607-b52e-c7ab466e7f30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\cde7ed23-c0c9-458b-a39e-d270ef762ee2.jpg",
+      "PackagePath": "staticwebassets\\images\\cde7ed23-c0c9-458b-a39e-d270ef762ee2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\da794938-5860-4f4b-b905-57a65ca78805.jpg",
+      "PackagePath": "staticwebassets\\images\\da794938-5860-4f4b-b905-57a65ca78805.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\dd90804b-b074-4c61-b28f-e76ac742dc5c_tacoschicken.jpg",
+      "PackagePath": "staticwebassets\\images\\dd90804b-b074-4c61-b28f-e76ac742dc5c_tacoschicken.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\e5274a42-bf4a-4be2-84ff-71bd3888749a.jpg",
+      "PackagePath": "staticwebassets\\images\\e5274a42-bf4a-4be2-84ff-71bd3888749a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\ed21f775-95da-445b-9381-37b86c6f5990.jpg",
+      "PackagePath": "staticwebassets\\images\\ed21f775-95da-445b-9381-37b86c6f5990.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\fish taco.jpg",
+      "PackagePath": "staticwebassets\\images\\fish taco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\images\\tacoschicken.jpg",
+      "PackagePath": "staticwebassets\\images\\tacoschicken.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\about-2.jpg",
+      "PackagePath": "staticwebassets\\img\\about-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\about.jpg",
+      "PackagePath": "staticwebassets\\img\\about.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\chefs\\chefs-1.jpg",
+      "PackagePath": "staticwebassets\\img\\chefs\\chefs-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\chefs\\chefs-2.jpg",
+      "PackagePath": "staticwebassets\\img\\chefs\\chefs-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\chefs\\chefs-3.jpg",
+      "PackagePath": "staticwebassets\\img\\chefs\\chefs-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\events-1.jpg",
+      "PackagePath": "staticwebassets\\img\\events-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\events-2.jpg",
+      "PackagePath": "staticwebassets\\img\\events-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\events-3.jpg",
+      "PackagePath": "staticwebassets\\img\\events-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\events-4.jpg",
+      "PackagePath": "staticwebassets\\img\\events-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-1.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-2.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-3.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-4.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-5.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-6.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-7.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\gallery\\gallery-8.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery\\gallery-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\hero-img.png",
+      "PackagePath": "staticwebassets\\img\\hero-img.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\logo.png",
+      "PackagePath": "staticwebassets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-1.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-1.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-2.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-2.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-3.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-3.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-4.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-4.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-5.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-5.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\menu\\menu-item-6.png",
+      "PackagePath": "staticwebassets\\img\\menu\\menu-item-6.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\reservation.jpg",
+      "PackagePath": "staticwebassets\\img\\reservation.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\stats-bg.jpg",
+      "PackagePath": "staticwebassets\\img\\stats-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\team-shape.svg",
+      "PackagePath": "staticwebassets\\img\\team-shape.svg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\testimonials\\testimonials-1.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonials\\testimonials-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\testimonials\\testimonials-2.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonials\\testimonials-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\testimonials\\testimonials-3.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonials\\testimonials-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\img\\testimonials\\testimonials-4.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonials\\testimonials-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\scss\\Readme.txt",
+      "PackagePath": "staticwebassets\\scss\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\aos\\aos.cjs.js",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.cjs.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\aos\\aos.esm.js",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\aos\\aos.js.map",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.scss",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\css\\prb.txt",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\prb.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\purecounter\\purecounter_vanilla.js.map",
+      "PackagePath": "staticwebassets\\vendor\\purecounter\\purecounter_vanilla.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\Tp4Auth\\Tp4Auth\\wwwroot\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Tp4Auth.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Tp4Auth.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Tp4Auth.props",
+      "PackagePath": "build\\Tp4Auth.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Tp4Auth.props",
+      "PackagePath": "buildMultiTargeting\\Tp4Auth.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Tp4Auth.props",
+      "PackagePath": "buildTransitive\\Tp4Auth.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

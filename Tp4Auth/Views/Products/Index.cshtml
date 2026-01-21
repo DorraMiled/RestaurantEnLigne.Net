@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Tp4Auth.Models.Product>
+
+@{
+    ViewData["Title"] = "Menu";
+}
+<div class="container section-title" data-aos="fade-up">
+    <h2>Our Menu</h2>
+    <p><span>Check Our</span> <span class="description-title">Yummy Menu</span></p>
+</div><!-- End Section Title -->
+
+<p class="text-center">
+    <a class="btn btn-success mb-4" asp-action="Create"><i class="bi bi-plus-circle"></i> Nouveau Produit</a>
+</p>
+
+<div class="container">
+    <div class="row justify-content-center g-4">
+        @foreach (Product prod in Model)
+        {
+            <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 rounded-4" style="font-size: 0.95rem;">
+                    <img src="@Url.Content(prod.ImageUrl)" class="card-img-top rounded-top object-fit-cover" style="height: 180px; object-fit: cover;" alt="@prod.Description" />
+                    <div class="card-body d-flex flex-column p-3">
+                        <h5 class="card-title fw-semibold text-dark">@prod.Name</h5>
+                        <p class="card-text text-muted">@prod.Description</p>
+                        <p class="card-text"><strong>Calories:</strong> @(prod.ProductIngredients?.Sum(pi => pi.Ingredient.calories ?? 0) ?? 0) kcal</p>
+                        <p class="card-text text-danger"><strong>Prix:</strong> @prod.Price D</p>
+
+                        <div class="mt-auto d-flex justify-content-between">
+                            <a class="btn btn-outline-primary btn-sm" asp-controller="Products" asp-action="Edit" asp-route-id="@prod.ProductId">
+                                <i class="bi bi-pencil-fill"></i>
+                            </a>
+                            <a class="btn btn-outline-info btn-sm" asp-controller="Products" asp-action="Details" asp-route-id="@prod.ProductId">
+                                <i class="bi bi-info-circle-fill"></i>
+                            </a>
+                            <a class="btn btn-outline-danger btn-sm" asp-controller="Products" asp-action="Delete" asp-route-id="@prod.ProductId">
+                                <i class="bi bi-trash-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+
